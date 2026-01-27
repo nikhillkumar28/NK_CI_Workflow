@@ -1,1 +1,1 @@
-Print("CI Workflow Demo")
+print("CI Workflow Demo")
